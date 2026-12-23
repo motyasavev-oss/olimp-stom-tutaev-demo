@@ -56,12 +56,25 @@
     .mobile-bar .btn { min-height: 44px; width: 100%; font-size: 0.88rem; }
     @media (max-width: 860px) { .nav-links { display: none; } .hero { padding: 30px 0 40px; } .hero-grid, .grid, .contacts { grid-template-columns: 1fr; gap: 20px; } section { padding: 42px 0; } .map, .map iframe { min-height: 270px; height: 270px; } .mobile-bar { display: grid; } body { padding-bottom: 72px; } }
     @media (max-width: 520px) { .actions { flex-direction: column; } .actions .btn { width: 100%; } }
+  
+  :is(a,button,summary):focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 6px; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
+  @media (max-width: 520px) { .wrap { width: min(100% - 24px, 1140px); } .nav { gap: 8px; } .brand { font-size: 0.96rem; min-width: 0; } .tel { font-size: 0.8rem; flex-shrink: 0; } .brand-xs-hide { display: none; } }
+  @media (max-width: 360px) { .wrap { width: min(100% - 18px, 1140px); } .brand { font-size: 0.9rem; } .tel { font-size: 0.76rem; } }
   </style>
+  <link rel="canonical" href="https://motyasavev-oss.github.io/olimp-stom-tutaev-demo/">
+  <meta property="og:title" content="Стоматология «Олимп» — Лечение зубов в Тутаеве">
+  <meta property="og:description" content="Стоматология Олимп в Тутаеве (ул. Моторостроителей, 56). Лечение зубов, профессиональная гигиена, протезирование, бесплатная консультация. Ежедневно 09:00–19:00. Рейтинг 4.5.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://motyasavev-oss.github.io/olimp-stom-tutaev-demo/">
+  <meta property="og:image" content="https://motyasavev-oss.github.io/olimp-stom-tutaev-demo/assets/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Стоматология «Олимп»", "url": "https://motyasavev-oss.github.io/olimp-stom-tutaev-demo/", "telephone": "+7 (908) 027-20-20", "address": {"@type": "PostalAddress", "streetAddress": "ул. Моторостроителей, 56", "addressLocality": "Тутаев", "addressCountry": "RU"}, "description": "Стоматология: лечение, гигиена, протезирование", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.5", "bestRating": "5"}}</script>
 </head>
 <body>
   <header>
     <div class="wrap nav">
-      <a class="brand" href="#">Стоматология «Олимп»</a>
+      <a class="brand" href="#"><span class="brand-xs-hide">Стоматология </span>«Олимп»</a>
       <nav class="nav-links"><a href="#services">Услуги</a><a href="#contacts">Контакты</a></nav>
       <a class="tel" href="tel:+79080272020">+7 (908) 027-20-20</a>
     </div>
@@ -78,7 +91,7 @@
           </div>
         </div>
         <div class="panel">
-          <div class="panel-photo"><img src="assets/hero.jpg" alt="Светлый современный кабинет стоматологии" /></div>
+          <div class="panel-photo"><picture><source srcset="assets/hero.webp" type="image/webp"><img src="assets/hero.jpg" alt="Светлый современный кабинет стоматологии"  width="1280" height="856" decoding="async"></picture></div>
           <div class="panel-body">
             <div class="fact"><span>Рейтинг Яндекс Карт</span><strong>4.5</strong></div>
             <div class="fact"><span>Режим работы</span><strong>Ежедневно 09:00–19:00</strong></div>
@@ -111,7 +124,7 @@
             <a class="btn btn-soft" href="https://vk.com/club229283057" target="_blank" rel="noopener">ВКонтакте</a>
           </div>
         </div>
-        <div class="map"><iframe src="https://yandex.ru/map-widget/v1/?ll=39.514302%2C57.865985&z=15&pt=39.514302,57.865985,pm2rdm" title="Стоматология Олимп на карте Тутаева"></iframe></div>
+        <div class="map"><iframe src="https://yandex.ru/map-widget/v1/?ll=39.514302%2C57.865985&z=15&pt=39.514302,57.865985,pm2rdm" title="Стоматология Олимп на карте Тутаева" loading="lazy"></iframe></div>
       </div>
     </section>
   </main>
